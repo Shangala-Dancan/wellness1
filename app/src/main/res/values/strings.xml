@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">mambashangala</string>
+
+
+
+        <string name="healthy_recipes_string">1.Fruit Salad\nA mix of fresh fruits like bananas, apples, and oranges.\n\n
+        2. Grilled Chicken\nLow-fat grilled chicken served with vegetables.\n\n
+        3. Vegetable Stir Fry\nCarrots, broccoli, and peppers cooked lightly.\n\n
+        4. Oatmeal Breakfast\nOats with milk and fruits.\n\n5. Avocado Toast\nWhole grain bread topped with avocado.\n\n
+        6. Boiled Eggs\nRich in protein and easy to prepare.\n\n7. Smoothie Bowl\nBlended fruits with yogurt and nuts.\n\n
+        8. Brown Rice and Beans\nHealthy and full of fiber.\n\n9. Baked Fish\nFish baked with lemon and spices.\n\n
+        10. Greek Yogurt with Honey\nGood for digestion and very nutritious.</string>
+
+        <string name="nutrition">
+        Nutrition Tips\n\
+        n1. Eat a Balanced Diet\n
+        Include carbohydrates, proteins, and healthy fats in every meal.\n\n
+        2. Stay Hydrated\nDrink plenty of water throughout the day to support body functions.\n\n
+        3. Eat More Fruits and Vegetables\nThey are rich in vitamins, minerals, and fiber.\n\n
+        4. Choose Whole Grains\nOpt for brown rice, oats, and whole wheat instead of refined grains.\n\n
+        5. Limit Sugar Intake\nReduce consumption of sugary drinks and snacks.\n\n
+        6. Include Protein in Meals\nEat foods like eggs, beans, fish, and lean meat.\n\n
+        7. Reduce Salt Intake\nToo much salt can increase the risk of high blood pressure.\n\n
+        8. Eat Healthy Fats\nChoose sources like avocados, nuts, and olive oil.\n\n
+        9. Dont Skip Breakfast\nStart your day with a healthy meal for energy and focus.\n\n
+        10. Practice Portion Control\nAvoid overeating by eating moderate portions.
+    </string>
+
+        <string name="meditation">Meditation Guide\n\n
+        1. Find a Quiet Space\nChoose a calm and peaceful place where you wont be disturbed.\n\n
+        2. Sit Comfortably\nSit in a relaxed position with your back straight.\n\n
+        3. Focus on Your Breath\nBreathe in slowly through your nose and out through your mouth.\n\n
+        4. Be Present\nLet go of thoughts about the past or future and stay in the moment.\n\n
+        5. Start Small\nBegin with 5–10 minutes and gradually increase your time.\n\n
+        6. Use a Calm Mindset\nDont force your thoughts away—just observe them and let them pass.\n\n
+        7. Practice Regularly\nMeditate daily to build consistency and mental clarity.\n\n
+        8. Relax Your Body\nRelease tension from your shoulders, neck, and face.\n\n
+        9. Try Guided Meditation\nListen to calming instructions if youre a beginner.\n\n
+        10. End Gently\nSlowly open your eyes and take a moment before returning to your day.</string>
+
+    </resources>
